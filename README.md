@@ -7,7 +7,7 @@
 1. 克隆本仓库，用 Obsidian 打开这个文件夹作为库。
 2. 设置 → 第三方插件：安装并启用 **Dataview、Minimal Settings、Hider**；外观里启用三个 CSS 片段（`checklist-notes`、`minimal-warm-paper`、`paper-extras`）。
 3. 照 `09_templates/` 里的空白模板建自己的日记、卡片和学科主笔记。
-4. 打开根目录 `00_看板.md`，看板会自动扫 `07_subjects/` 下的卡片组成复习队列。
+4. 打开根目录 `00_看板.md`（已默认钉在左侧「书签」面板顶部，方便快速进入），看板会自动扫 `07_subjects/` 下的卡片组成复习队列。
 
 ## 文档索引
 
