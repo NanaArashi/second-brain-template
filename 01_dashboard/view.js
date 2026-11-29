@@ -1,5 +1,5 @@
 /* 01_dashboard/view.js — SecondBrain 看板 v1
-   由根目录 看板.md 的 dataviewjs 块调用：await dv.view("01_dashboard")
+   由根目录 00_看板.md 的 dataviewjs 块调用：await dv.view("01_dashboard")
    dv = Dataview 行内 API；input.raw 为 true 时只打印数据（见 debug.md）。
    分三层：collect*（取数）→ render*（拼 HTML）→ bind（点击、打勾、记一笔、新建）。 */
 

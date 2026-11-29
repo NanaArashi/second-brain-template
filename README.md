@@ -5,9 +5,9 @@
 ## 快速开始（给使用者）
 
 1. 克隆本仓库，用 Obsidian 打开这个文件夹作为库。
-2. 设置 → 第三方插件：安装并启用 **Dataview、Minimal Settings、Hider**；外观里启用两个 CSS 片段（`checklist-notes`、`minimal-warm-paper`）。
+2. 设置 → 第三方插件：安装并启用 **Dataview、Minimal Settings、Hider**；外观里启用三个 CSS 片段（`checklist-notes`、`minimal-warm-paper`、`paper-extras`）。
 3. 照 `09_templates/` 里的空白模板建自己的日记、卡片和学科主笔记。
-4. 打开根目录 `看板.md`，看板会自动扫 `07_subjects/` 下的卡片组成复习队列。
+4. 打开根目录 `00_看板.md`，看板会自动扫 `07_subjects/` 下的卡片组成复习队列。
 
 ## 文档索引
 
@@ -20,6 +20,7 @@
 
 | 目录 | 内容 |
 |---|---|
+| `00_attachments/` | 粘贴进来的截图/图片统一收纳处（双链按文件名引用，挪位置不破图）；Obsidian 默认附件位置 |
 | `01_dashboard/` | 看板 `view.js` / `view.css` / 字体 / 资讯·科研·流水线脚本 |
 | `02_daily` `03_weekly` | 日记与周复盘 |
 | `04_learning` | 周计划、进度真源、周节奏、技术栈 |

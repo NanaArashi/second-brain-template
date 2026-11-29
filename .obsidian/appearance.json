@@ -2,7 +2,8 @@
   "showRibbon": true,
   "enabledCssSnippets": [
     "checklist-notes",
-    "minimal-warm-paper"
+    "minimal-warm-paper",
+    "paper-extras"
   ],
   "cssTheme": "",
   "accentColor": "",
